@@ -1,0 +1,14 @@
+C:\Users\Rafa\controle\caixaeletronico\bin\Debug\net8.0\caixaeletronico.exe
+C:\Users\Rafa\controle\caixaeletronico\bin\Debug\net8.0\caixaeletronico.deps.json
+C:\Users\Rafa\controle\caixaeletronico\bin\Debug\net8.0\caixaeletronico.runtimeconfig.json
+C:\Users\Rafa\controle\caixaeletronico\bin\Debug\net8.0\caixaeletronico.dll
+C:\Users\Rafa\controle\caixaeletronico\bin\Debug\net8.0\caixaeletronico.pdb
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.AssemblyInfoInputs.cache
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.AssemblyInfo.cs
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.csproj.CoreCompileInputs.cache
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.dll
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\refint\caixaeletronico.dll
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.pdb
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\caixaeletronico.genruntimeconfig.cache
+C:\Users\Rafa\controle\caixaeletronico\obj\Debug\net8.0\ref\caixaeletronico.dll
